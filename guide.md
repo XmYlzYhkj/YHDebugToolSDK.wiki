@@ -67,6 +67,6 @@ modelC.productUrl = @"http:product_modelC";//生产地址
 modelC.testUrl = @"http:test_modelC";//测试地址
 modelC.devUrl = @"http:dev_modelC";//开发地址
 modelC.moduleName = @"在线取药";//模块名称
-modelC.moduleId = @"YH_modelC";//模块id,必读
+modelC.moduleId = @"YH_modelC";//模块id,必填
 [YHDebugToolManger addModuleModel:modelC];
 ```
