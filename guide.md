@@ -70,3 +70,15 @@ modelC.moduleName = @"在线取药";//模块名称
 modelC.moduleId = @"YH_modelC";//模块id,必填
 [YHDebugToolManger addModuleModel:modelC];
 ```
+
+### 显示界面
+
+> 步骤：摇一摇--》进入功能列表页--》切换开发环境
+
+> 1、点击即可切换环境
+
+> 2、左滑--》显示功能菜单--》复制 与 编辑
+
+> 3、进入编辑界面，可以编辑网址。
+
+
