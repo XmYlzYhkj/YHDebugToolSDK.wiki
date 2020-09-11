@@ -18,6 +18,8 @@ podfile文件设置第三方工具包
 
 ```pod 'FLEX' , :configurations => ['Debug']```
 
+[FLEX官网](https://github.com/FLEXTool/FLEX)
+
 因为FLEX有使用未公开苹果API，所以只有在Debug模式下调试，否则上传新包到App Store将会被拒绝
 
 ### 2、如何使用
