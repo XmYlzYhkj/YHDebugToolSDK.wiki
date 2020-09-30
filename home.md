@@ -71,8 +71,17 @@ modelC.devUrl = @"http:dev_modelC";//开发地址
 modelC.moduleName = @"在线取药";//模块名称
 modelC.moduleId = @"YH_modelC";//模块id,必填
 [YHDebugToolManger addModuleModel:modelC];
+
 ```
 
+获取环境Url
+
+```
+YHDebugToolEnvModel *model = [YHDebugToolManger getModuleEnvModelWithId:@"YH_modelC"];
+    
+return [model getCurrentEnvUrl];
+
+```
 ### 显示界面
 
 > 步骤：摇一摇--》进入功能列表页--》切换开发环境
